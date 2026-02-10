@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: monospace;
+}
+
+body {
+  background: #ffd6e8;
+  overflow: hidden;
+}
+
+/* CANVAS */
+canvas {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  background: url("background.svg") no-repeat center center;
+  background-size: cover;
+}
+
+/* OVERLAYS */
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: none;
+  background: rgba(255, 214, 232, 0.96);
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 20px;
+}
+
+.overlay p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+button {
+  background: #ff5fa2;
+  color: white;
+  border: none;
+  padding: 14px 24px;
+  border-radius: 14px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 6px;
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+}

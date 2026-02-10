@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Save Bubby 💗</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <canvas id="game"></canvas>
+
+  <!-- CRASH SCREEN -->
+  <div id="crash-screen" class="overlay">
+    <p>bubby nooo 😭 I need you… try again?</p>
+    <button onclick="restartGame()">Try Again</button>
+  </div>
+
+  <!-- FINAL SCREEN -->
+  <div id="final-screen" class="overlay">
+    <p>
+      You got me through every obstacle.<br />
+      Just like you always do.<br /><br />
+      Will you be my Valentine?
+    </p>
+    <div class="buttons">
+      <button onclick="celebrate()">YES</button>
+      <button onclick="celebrate()">YES</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
